@@ -1,4 +1,4 @@
-# sujant.xyz
+# sujant.com
 
 A personal site written in Markdown. A small Node.js build generates HTML, CSS, feeds, and static files for any host that serves directory indexes.
 

@@ -1,4 +1,4 @@
-# sujant.xyz codebase guide
+# sujant.com codebase guide
 
 This is the historical Hugo guide for revision `634ef95`. For the current static build and authoring workflow, see [the README](README.md).
 
@@ -15,7 +15,7 @@ This repository builds a personal blog with Hugo and the PaperMod theme. Hugo re
 
 ## Site configuration and routes
 
-- [`hugo.toml` lines 1–4](https://github.com/sujantkumarkv/sujant.com/blob/634ef95c220863b98662d6e29424edbb24926638/hugo.toml#L1-L4) set the canonical base URL to `https://sujant.xyz/`, the language to `en-us`, the site title, and the PaperMod theme. The checkout's directory name has no bearing on public URLs.
+- [`hugo.toml` lines 1–4](https://github.com/sujantkumarkv/sujant.com/blob/634ef95c220863b98662d6e29424edbb24926638/hugo.toml#L1-L4) set the canonical base URL to `https://sujant.com/`, the language to `en-us`, the site title, and the PaperMod theme. The checkout's directory name has no bearing on public URLs.
 - [Lines 6–19](https://github.com/sujantkumarkv/sujant.com/blob/634ef95c220863b98662d6e29424edbb24926638/hugo.toml#L6-L19) supply the home introduction, including Markdown emphasis and the wave emoji, and the email, X, and GitHub social links. [Lines 21–31](https://github.com/sujantkumarkv/sujant.com/blob/634ef95c220863b98662d6e29424edbb24926638/hugo.toml#L21-L31) declare Home and Posts in that order through menu weights.
 - [`archetypes/default.md`](https://github.com/sujantkumarkv/sujant.com/blob/634ef95c220863b98662d6e29424edbb24926638/archetypes/default.md#L1-L5) is the input to `hugo new content posts/<slug>.md`. It uses the filename to create a title, substitutes Hugo's creation timestamp, and sets `draft = true`. Existing posts use TOML front matter with `title`, `date`, and `draft`. The filename supplies the slug because the posts have no URL or slug overrides. A file at `content/posts/<slug>.md` becomes `posts/<slug>/index.html` and is served at `/posts/<slug>/`.
 - Hugo assembles `/`, the `/posts/` section, the empty `/categories/` and `/tags/` taxonomy indexes, RSS feeds, `/sitemap.xml`, and `/404.html`. The checked-in first-page pagination redirects are under `/page/1/` and `/posts/page/1/`. No source post defines categories or tags. Configuration leaves search, archives, and profile mode unused.

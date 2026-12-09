@@ -1,6 +1,6 @@
 # How to write like sujānt
 
-Use this document when drafting or editing posts for **sujant.xyz** (static Markdown blog). The goal is not polished copywriting. It is to sound like **one specific person** writing honestly on the internet: ambitious, self-critical, technical when needed, messy-human when not.
+Use this document when drafting or editing posts for **sujant.com** (static Markdown blog). The goal is not polished copywriting. It is to sound like **one specific person** writing honestly on the internet: ambitious, self-critical, technical when needed, messy-human when not.
 
 **Do not “fix” the voice.** Preserve lowercase habits, run-ons, casual grammar, and small mistakes unless they block comprehension. Never rewrite into corporate blog tone, LinkedIn voice, or generic AI prose.
 

@@ -1,4 +1,4 @@
-# Migrate sujant.xyz to a framework-free Markdown blog
+# Migrate sujant.com to a framework-free Markdown blog
 
 Build a white, black, and gray personal site with a compact terminal-inspired header, a list of posts, a dedicated Reading List, and a small piece of original ASCII art. The author writes one Markdown file per post. The build turns Markdown and static assets into ordinary HTML, CSS, and files that a static host can serve directly. A local browser tool converts future images into ASCII text for the author to paste into Markdown.
 
@@ -26,7 +26,7 @@ Use ES modules and the Node standard library for filesystem operations, templati
 | `npm run build:drafts` | Build into `.preview/` with drafts visible on the home and Posts lists and marked “Draft” on their pages. Set `noindex` on every preview HTML page. Keep drafts out of feeds and the sitemap. |
 | `npm test` | Run focused regression checks with Node’s built-in test runner. |
 
-Keep `https://sujant.xyz/`, the site title `sujānt kumār kv`, the language `en-US`, and the existing three social links in one builder configuration. Use root-relative internal links and assets. Serve the output at the host root with directory index support. Use absolute production URLs for canonicals, feeds, and the sitemap.
+Keep `https://sujant.com/`, the site title `sujānt kumār kv`, the language `en-US`, and the existing three social links in one builder configuration. Use root-relative internal links and assets. Serve the output at the host root with directory index support. Use absolute production URLs for canonicals, feeds, and the sitemap.
 
 Build in a sibling staging directory. Run source, route, and local link checks before promoting it. Keep the previous output available until promotion succeeds and restore it if promotion fails. Replace the full directory on success so removed pages cannot linger. Fail with the affected file or URL and a concrete message. Build from the repository paths resolved relative to the script, independent of the caller’s working directory. The builder requires no network access after installation.
 

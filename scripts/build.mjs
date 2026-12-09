@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import MarkdownIt from 'markdown-it';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const origin = 'https://sujant.xyz';
+const origin = 'https://sujant.com';
 const name = 'sujānt kumār kv';
 const markdown = new MarkdownIt({ html: false, typographer: false });
 const legacyPosts = ['deepshardtasks', 'lowlevel', 'lowlevelarc', 'mlx'];
