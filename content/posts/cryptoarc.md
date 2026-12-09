@@ -1,8 +1,8 @@
-+++
-title = 'crypto arc work'
-date = 2024-05-21T19:31:25+05:30
-draft = false
-+++
+---
+title: crypto arc work
+date: 2024-05-21T19:31:25+05:30
+draft: false
+---
 
 around 2021-2022, i first found blockchains and it was fascinating as a piece of technology to me and specially after you know the "satoshi lore", how can one not be a fan? he singlehandely catalysed a financial change. bitcoin wasn't created to create digital money and this isn't what most people don't understand, instead it came to exist naturally as part on how the system was architected. i'm open to learn whatever strikes my curiosity, so next thing i knew was heads down into blockchain papers.
 

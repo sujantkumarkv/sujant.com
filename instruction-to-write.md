@@ -1,6 +1,6 @@
 # How to write like sujānt
 
-Use this document when drafting or editing posts for **sujant.xyz** (Hugo + PaperMod). The goal is not polished copywriting. It is to sound like **one specific person** writing honestly on the internet: ambitious, self-critical, technical when needed, messy-human when not.
+Use this document when drafting or editing posts for **sujant.xyz** (static Markdown blog). The goal is not polished copywriting. It is to sound like **one specific person** writing honestly on the internet: ambitious, self-critical, technical when needed, messy-human when not.
 
 **Do not “fix” the voice.** Preserve lowercase habits, run-ons, casual grammar, and small mistakes unless they block comprehension. Never rewrite into corporate blog tone, LinkedIn voice, or generic AI prose.
 
@@ -9,18 +9,20 @@ Use this document when drafting or editing posts for **sujant.xyz** (Hugo + Pape
 ## Site context (mechanical)
 
 - Posts live at `content/posts/<slug>.md` → URL `/posts/<slug>/`.
-- Hugo front matter (typical):
+- Post metadata uses three single-line fields. Set `draft: true` while writing.
 
 ```markdown
-+++
-title = 'post title (often lowercase or plain, not clickbait)'
-date = 2024-05-21T19:28:46+05:30
-draft = false
-+++
+---
+title: post title (often lowercase or plain, not clickbait)
+date: 2024-05-21T19:28:46+05:30
+draft: false
+---
 ```
 
-- Images: `/assets/<folder>/<file>.webp` (folder usually matches post topic, e.g. `legalpilot`, `notes`, `timeseries`).
-- Twitter embeds (PaperMod): `{{< twitter user="sujantkumarkv" id="..." >}}`
+- Run `npm ci` once, then `npm run dev` and open `http://127.0.0.1:3000/` to preview drafts with live reload. Run `npm run build` for public output in `dist/`.
+- Put images in `static/assets/<folder>/` and link them as `/assets/<folder>/<file>.webp`. Put attachments in `static/files/` and link them under `/files/`.
+- Link X posts directly with `[View post on X](https://x.com/sujantkumarkv/status/…)`.
+- Edit the Reading List in `content/reading.md`. For image-based ASCII art, open `tools/image-to-ascii.html` locally, then paste the converted text into an `ascii` fence.
 - Link out freely to GitHub, HF, X profiles, papers, Product Hunt, etc.
 
 ---
@@ -98,7 +100,7 @@ Then jump in—no formal intro per entry.
 
 - Bullet lists for **immediate goals** with aggressive timelines (“$1M ARR in 4 months”).
 - Long **stream-of-consciousness** paragraphs when processing life (AMC, BBG, impostor feelings, goggins, bluelock).
-- Embed **tweets** where they already said the thing.
+- Link **X posts** where they already said the thing.
 - Blockquote **other people’s lines** (investor quote, manga dialogue, papers).
 - Pop culture **as moral fuel** (Blue Lock, Demon Slayer, Black Clover quotes, isekai metaphor).
 - Mix **Hinglish fragments** rarely in quotes/tweets; body stays mostly English.

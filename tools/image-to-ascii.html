@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Image to ASCII</title>
+<style>
+body { max-width: 68ch; margin: 2rem auto; padding: 0 1rem; color: #181818; font: 1rem/1.6 system-ui, sans-serif; }
+h1, pre { font-family: ui-monospace, monospace; }
+form { display: grid; gap: .6rem; justify-items: start; }
+pre { overflow: auto; background: #f5f5f5; padding: 1rem; }
+button, input { font: inherit; }
+</style>
+<main>
+<h1>Image to ASCII</h1>
+<form>
+  <label for="image">PNG, JPEG, or WebP</label>
+  <input id="image" type="file" accept="image/png,image/jpeg,image/webp" required>
+  <label for="columns">Columns (20–100)</label>
+  <input id="columns" type="number" min="20" max="100" value="64" required>
+  <button type="submit">Convert</button>
+  <button id="download" type="button" disabled>Download text</button>
+</form>
+<p id="status" role="status"></p>
+<pre id="preview" aria-label="ASCII preview" tabindex="0" hidden></pre>
+</main>
+<script>
+const form = document.querySelector('form');
+const input = document.querySelector('#image');
+const columnsInput = document.querySelector('#columns');
+const download = document.querySelector('#download');
+const status = document.querySelector('#status');
+const preview = document.querySelector('#preview');
+const ramp = '@%#*+=-:. ';
+let conversion = 0;
+
+function reset() {
+  conversion++;
+  preview.textContent = '';
+  preview.hidden = true;
+  download.disabled = true;
+  status.textContent = '';
+}
+
+function toAscii(bitmap, columns) {
+  const rows = Math.min(200, Math.max(1, Math.round(columns * bitmap.height / bitmap.width * 0.5)));
+  const canvas = document.createElement('canvas');
+  canvas.width = columns;
+  canvas.height = rows;
+  const context = canvas.getContext('2d');
+  context.fillStyle = '#fff';
+  context.fillRect(0, 0, columns, rows);
+  context.drawImage(bitmap, 0, 0, columns, rows);
+  const { data } = context.getImageData(0, 0, columns, rows);
+  const lines = [];
+  for (let y = 0; y < rows; y++) {
+    let line = '';
+    for (let x = 0; x < columns; x++) {
+      const i = (y * columns + x) * 4;
+      const brightness = 0.2126 * data[i] + 0.7152 * data[i + 1] + 0.0722 * data[i + 2];
+      line += ramp[Math.round(brightness / 255 * (ramp.length - 1))];
+    }
+    lines.push(line);
+  }
+  return lines.join('\n');
+}
+
+form.addEventListener('input', reset);
+form.addEventListener('submit', async event => {
+  event.preventDefault();
+  reset();
+  const current = conversion;
+  const file = input.files[0];
+  const columns = columnsInput.valueAsNumber;
+  if (!file || !['image/png', 'image/jpeg', 'image/webp'].includes(file.type)) {
+    status.textContent = 'Choose a PNG, JPEG, or WebP image.';
+    return;
+  }
+  if (!Number.isInteger(columns) || columns < 20 || columns > 100) {
+    status.textContent = 'Enter a whole number from 20 to 100.';
+    return;
+  }
+
+  let bitmap;
+  try {
+    bitmap = await createImageBitmap(file);
+    if (current !== conversion) return;
+    preview.textContent = toAscii(bitmap, columns);
+    preview.hidden = false;
+    download.disabled = false;
+    status.textContent = 'Conversion ready.';
+  } catch {
+    if (current === conversion) status.textContent = 'Could not read this image.';
+  } finally {
+    bitmap?.close();
+  }
+});
+
+download.addEventListener('click', () => {
+  const url = URL.createObjectURL(new Blob([preview.textContent], { type: 'text/plain;charset=utf-8' }));
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = 'image-ascii.txt';
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+});
+</script>
+</html>

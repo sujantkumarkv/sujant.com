@@ -1,0 +1,39 @@
+:root {
+  color: #181818;
+  background: #fff;
+  font: 1rem/1.65 system-ui, sans-serif;
+  --muted: #5c5c5c;
+  --rule: #d9d9d9;
+  --code: #f5f5f5;
+  --mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+body { max-width: 68ch; margin: auto; padding: 0 1rem; overflow-wrap: anywhere; }
+a { color: inherit; text-underline-offset: .18em; }
+a:focus-visible, main:focus-visible { outline: 2px solid #181818; outline-offset: 4px; }
+.skip { position: absolute; inset-inline-start: 1rem; top: -5rem; padding: .5rem; background: white; }
+.skip:focus { top: 1rem; }
+header, footer, time, code, pre { font-family: var(--mono); }
+.site-header, footer { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+.site-header { justify-content: space-between; padding: 1.25rem 0; border-bottom: 1px solid var(--rule); }
+.brand, nav a { text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: .35rem 1rem; }
+nav a:hover, nav [aria-current] { text-decoration: underline; }
+nav .section { font-weight: 700; }
+main { margin: 2.5rem 0 3.5rem; }
+footer { border-top: 1px solid var(--rule); padding: 1rem 0 2rem; color: var(--muted); font-size: .875rem; }
+h1, h2, h3 { line-height: 1.2; }
+h1 { margin: 0 0 .6rem; font-size: clamp(2rem, 6vw, 2.75rem); letter-spacing: -.035em; }
+h2 { margin-top: 1.8em; }
+.intro { color: var(--muted); }
+time { color: var(--muted); font-size: .875rem; white-space: nowrap; }
+.post-list { padding: 0; margin: 0; list-style: none; border-top: 1px solid var(--rule); }
+.post-list li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .1rem 1rem; padding: .65rem 0; border-bottom: 1px solid var(--rule); }
+.post-list a { font-weight: 550; }
+.post-body { margin-top: 1.7rem; }
+blockquote { border-left: 2px solid var(--rule); margin-inline: 0; padding-inline-start: 1rem; color: var(--muted); }
+img { max-width: 100%; height: auto; }
+code { background: var(--code); padding: .1em .25em; }
+pre { max-width: 100%; overflow-x: auto; background: var(--code); padding: .75rem; }
+pre code { padding: 0; background: transparent; }
+.motif { background: transparent; padding: 0; margin-block: 1.5rem; }
+@media (max-width: 420px) { .post-list time { flex-basis: 100%; } }

@@ -1,8 +1,8 @@
-+++
-title = 'staffchahiye'
-date = 2025-07-30T03:00:00+05:30
-draft = false
-+++
+---
+title: staffchahiye
+date: 2025-07-30T03:00:00+05:30
+draft: false
+---
 
 > a social initiative turned startup - [staffchahiye.com](https://staffchahiye.com) (we also had `thestaffcompany.com` before it expired, same product), where we tried to help blue collar workers actually get hired in the fragmented HoReCa (Hotel Restaurant Cafe) industry. Millions of people are in that bracket in india & we can't fix all of it, but we thought we could do *something* with technology.
 

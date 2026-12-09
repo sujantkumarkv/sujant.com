@@ -1,8 +1,8 @@
-+++
-title = 'illegal trading fund'
-date = 2025-01-30T02:00:00+05:30
-draft = false
-+++
+---
+title: illegal trading fund
+date: 2025-01-30T02:00:00+05:30
+draft: false
+---
 
 > straight out of college in 2024, me & friend vishudh tried to build a hedge fund—or at least that's what we called it because the dream was a real fund & eventually our own HFT ops someday. big ambition, we just wanted to dive in to work on this & not knowing SEBI regulations :))
 

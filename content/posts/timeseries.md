@@ -1,8 +1,8 @@
-+++
-title = 'timeseries transformers'
-date = 2024-05-23T00:00:00Z
-draft = false
-+++
+---
+title: timeseries transformers
+date: 2024-05-23T00:00:00Z
+draft: false
+---
 
 > i discuss my college project on using deep learning (notably, transformers' flavours) for prediction of streamflow of river stream (here, hemavathi basin).
 

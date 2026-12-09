@@ -1,8 +1,8 @@
-+++
-title = 'saas attempts'
-date = 2024-05-21T19:32:52+05:30
-draft = false
-+++
+---
+title: saas attempts
+date: 2024-05-21T19:32:52+05:30
+draft: false
+---
 
 it was during mid-late 2023. with [@sourav](https://x.com/aimlbigdata), i was trying for something to get off the ground.
 

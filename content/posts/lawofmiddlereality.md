@@ -1,8 +1,8 @@
-+++
-title = "Sujant's Law of Middle Reality"
-date = 2025-04-29T00:00:00+05:30
-draft = true
-+++
+---
+title: Sujant's Law of Middle Reality
+date: 2025-04-29T00:00:00+05:30
+draft: true
+---
 
 I hereby introduce, "Sujant's Law of Middle Reality"
 

@@ -1,8 +1,8 @@
-+++
-title = 'notes'
-date = 2025-01-11T00:00:00+05:30
-draft = false
-+++
+---
+title: notes
+date: 2025-01-11T00:00:00+05:30
+draft: false
+---
 
 > this contains my notes, me logging my thoughts on projects/goals/life etc as i go through them along the way. *it would be edited constantly & the latest log would always be on top.*
 
@@ -10,12 +10,12 @@ draft = false
 
 i don't have newyear resolution stuff (and my newyear is yet to come). i'm jotting down my immediate goals and starting the year with this energy.
 
-{{< twitter user="sujantkumarkv" id="1869500269618516175" >}}
+[View post on X](https://x.com/sujantkumarkv/status/1869500269618516175)
 
 - working on an AI skincare app so i'll launch it soon & take it to $1M ARR in 4 months.
 - read research papers: 
 ilya's 30 pappers + continuous learning of AI models from a live streaming datasource within 4 months.
-{{< twitter user="sujantkumarkv" id="1873863304730538347" >}}
+[View post on X](https://x.com/sujantkumarkv/status/1873863304730538347)
 - train MMA such that i gotta fight matches in next 6 months 
 - learn C in depth and build codecrafters & later build ML in C.
 - ship prabhav AI & raise grants (multilingual + voice support TBD) ~ within 2 month
@@ -32,7 +32,7 @@ its been quite a while now since i wrote here. but here's my 2024 wrapped tweet!
 update: i moved to another city on coast working for a tech services company. it was an opportunity
 to work for/with a large foreign bank (and i love finance at huge scale). me & friend vimshudh have been keen on building something (probably a fintech product) for the Private Equity or Big Fiannce world and if we genuinely solve their problems, they're a big payers industry; but we don't have much clue on how they operate so i thought the job will be a foot in the door to understand this world. i got assigned to teams & will start working this Jan2025. Let's see if this is even a good decision or not. i'll have to take matter in my hands so i'll be trying to speak people in this bank to work in the kinda finance+tech projects i might be interested in. 
 
-{{< twitter user="sujantkumarkv" id="1872909923216179640" >}}
+[View post on X](https://x.com/sujantkumarkv/status/1872909923216179640)
 
 yeah that illegal AMC was fun and we raised 1Million (not in USD lol) for it from the investor which I & friend vimshudh met but he said something that has stuck to me:
 
@@ -90,7 +90,7 @@ also, was watching goggins & one thing he said really stuck me. the host talks a
 
 realising that i seriously overcompare myself to others' situations & results. maharshi is doing great work, i haven't 'delved' into C but seeing smolorg, i think i should focus on that now. i need to do my things daily & daily and in some time, weeks or months, it'll be great too. i keep shifting my focus too much remember this:
 
-{{< twitter user="sujantkumarkv" id="1799415913365799057" >}}
+[View post on X](https://x.com/sujantkumarkv/status/1799415913365799057)
 
 > "once in a moment of joy and clarity, once i have realized and decided what's my well being, then i shall just do it. even if it feels like hell later, do it in an unwavering way. to such unwavering intent, it just can't be denied. that's well being."
 
@@ -110,7 +110,7 @@ i can rise to it too. constantly raising my limits is the only thing i need to d
 
 been slacking last few days. so much to do and you feel small and feel there's no time? well, you're correct but its probably the most important time in human history & you're whining? you've blood flowing through you, well and alive and yet you feel you can't. yacine san said me too: "you really can". i have the humanity's finest creation machine LLM god by my side and i can just do things. i need to do enough things to understand that i can actually *just do* anything.
 
-{{< twitter user="sujantkumarkv" id="1792529016001642823" >}}
+[View post on X](https://x.com/sujantkumarkv/status/1792529016001642823)
 
 >* 17may24
 
